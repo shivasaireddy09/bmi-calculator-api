@@ -1,55 +1,107 @@
-# BMI Calculator API
+# 🏥 BMI Calculator
 
-A simple REST API built with FastAPI that calculates Body Mass Index (BMI) and returns the BMI category.
+A full-stack BMI Calculator built with **React** and **FastAPI**. Users can enter their height and weight to calculate their Body Mass Index (BMI) and receive their BMI category, health advice, and potential health risks.
 
-## Features
+---
 
-- Calculate BMI
-- Returns BMI value
-- Returns BMI category
+## 🚀 Live Demo
+
+- Frontend: https://bmi-calculator-api-mauve.vercel.app/
+- Backend API: https://bmi-calculator-api-9qgi.onrender.com
+- API Docs: https://bmi-calculator-api-9qgi.onrender.com/docs
+
+---
+
+## ✨ Features
+
+- Calculate Body Mass Index (BMI)
+- Display BMI category
+- Health advice based on BMI
+- Health risk information
 - Input validation using Pydantic
-- Interactive API documentation with Swagger UI
+- Responsive React user interface
+- Interactive FastAPI Swagger documentation
 
-## Tech Stack
+---
 
+## 🛠️ Tech Stack
+
+### Frontend
+- React
+- Vite
+- JavaScript (JSX)
+- CSS
+- Axios
+
+### Backend
 - Python
 - FastAPI
 - Pydantic
 - Uvicorn
 
-## Project Structure
+### Deployment
+- Vercel
+- Render
 
-```
+### Version Control
+- Git
+- GitHub
+
+---
+
+## 📂 Project Structure
+
+```text
 BMI-CAL/
 │
 ├── backend/
 │   ├── main.py
 │   ├── calculator.py
-│   └── requirements.txt
+│   ├── requirements.txt
 │
 ├── frontend/
-├── .gitignore
-└── README.md
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── README.md
+└── .gitignore
 ```
 
-## Installation
+---
+
+## ⚙️ Installation
+
+### Clone the repository
 
 ```bash
-pip install -r backend/requirements.txt
+git clone <YOUR_GITHUB_REPO>
+cd BMI-CAL
 ```
 
-## Run
+### Backend
 
 ```bash
 cd backend
+pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-## API Endpoint
+### Frontend
 
-POST `/bmi/`
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-Example Input
+---
+
+## 📡 API Endpoint
+
+### POST `/bmi/`
+
+### Request
 
 ```json
 {
@@ -57,3 +109,26 @@ Example Input
   "weight": 70
 }
 ```
+
+### Response
+
+```json
+{
+  "BMI": 22.86,
+  "category": "Normal",
+  "advice": "Maintain a balanced diet and regular exercise.",
+  "problem": "Low health risk."
+}
+```
+
+---
+
+## 📸 Screenshots
+
+(Add screenshots of your application here.)
+
+---
+
+## 📜 License
+
+This project is created for learning and portfolio purposes.
